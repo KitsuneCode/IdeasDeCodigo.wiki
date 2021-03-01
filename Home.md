@@ -1,1 +1,1 @@
-Welcome to the IdeasDeCodigo wiki!
+Hola y bienvenidos :D
